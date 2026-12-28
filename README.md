@@ -39,6 +39,7 @@ Tools for cleaning noisy speech in the browser, before you export a full file.
 - [OpenAI Whisper](https://github.com/openai/whisper) - Open-source speech recognition model you can run locally to transcribe recordings in many languages.
 - [MacWhisper](https://www.macwhisper.com/) - Mac app that runs Whisper on-device so you can transcribe audio files without uploading them.
 - [Otter](https://otter.ai/) - Cloud transcription and meeting notes for live conversations and uploaded recordings.
+- [HearYou Voice](https://gethearyou.com) - Push-to-talk dictation for Windows (hold Ctrl+Win, speak, text is typed into any app). English and Hebrew, including mixed speech. Paid: free 14-day trial, then $29 one-time.
 
 ## Podcast hosting
 
